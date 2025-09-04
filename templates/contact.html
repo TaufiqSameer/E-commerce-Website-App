@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %} Contact page {% endblock %}
+
+
+{% block content %}
+<div class="about">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Whether you have questions, feedback, or need support, our team is here to help. 
+    Reach out to us using the form below or through any of our contact details.</p>
+
+    <!-- Contact Details -->
+    <div style="margin: 30px 0;">
+        <p><strong>Email:</strong> E-commerce@eco.com</p>
+        <p><strong>Phone:</strong> +91 12345567800</p>
+        <p><strong>Address:</strong> Rangareddy, Ibrahimpatnam, India</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form action="/send-message" method="POST" style="max-width: 600px; margin: auto;">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" required style="width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;"><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Your Email" required style="width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;"><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Your Message" required style="width: 100%; padding: 10px; height: 150px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;"></textarea><br>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+</div>
+
+{% endblock %}
